@@ -1,12 +1,7 @@
 name: Daily ETF signal mail
 
-# 10:00 Europe/Sofia on weekdays, covering the previous US session.
-# Runs the action-only ETF mailer from kaloyantosev/ema-200-300-reclaim using this repo's SMTP secrets.
-# Sends an email ONLY when at least one ETF fires a LONG or SHORT signal (zero empty mails).
+# Scheduled daily emails disabled. Manual trigger only via workflow_dispatch.
 on:
-  schedule:
-    - cron: '0 7 * * 1-5'
-    - cron: '0 8 * * 1-5'
   workflow_dispatch:
     inputs:
       lookback_sessions:
